@@ -1,0 +1,281 @@
+[
+  {
+    "domain": ".www.airbnb.mx",
+    "expiry": 1768767281,
+    "httpOnly": false,
+    "name": "hli",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": false,
+    "name": "rclu",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "%7B%22697001080%22%3A%22H%2FBquBqEd%2BaJR061SZJbJEJtRlAsc5xTYUVSPtY9TzU%3D%22%7D"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": false,
+    "name": "li",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "1"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": false,
+    "name": "hli",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": false,
+    "name": "rclmd",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "%7B%22697001080%22%3A%22email%22%7D"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": true,
+    "name": "_airbed_session_id",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "9469edfa074e145fc3882b4a3d0c4c6d"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1752876781,
+    "httpOnly": false,
+    "name": "bm_sv",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "0A07E6AC66C1D2F7E90A0447A9820B8B~YAAQTc8vFzy/ewiYAQAAF8QsHxxiPjk8RRxn90opB8AjwK6+9C9a6RyNn+aA89yweVtitYGizlE3eUYX6fA3j2041JB9J6hvDNEmIPJmQap3BhiHXCU1J8Xem0fw6Xsj0hBDuusyjXHSruYvEZ/flisiEnP6LntICJqkNcMxBC7vs6axz/9I8TIFliF75INABzSotWPY9qmpJSWoCzNrR9eaUAMM/XVvf0Ua992nRGPMuD0SfzTGqmARVn0bTUma~1"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429588,
+    "httpOnly": false,
+    "name": "_ga_2P6Q8PGG16",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GS2.1.s1752869583$o1$g0$t1752869588$j60$l0$h2084771650"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1760645581,
+    "httpOnly": false,
+    "name": "FPAU",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1.1.883728644.1752869584"
+  },
+  {
+    "domain": ".www.airbnb.mx",
+    "expiry": 1768767188,
+    "httpOnly": false,
+    "name": "auth_jitney_session_id",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "07dec332-3014-42b6-b2fe-b9312ef3ebc0"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1768767183,
+    "httpOnly": false,
+    "name": "_cci",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "cban%3Aac-ab9024aa-1589-47b7-b722-a4b5b37061de"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1768767183,
+    "httpOnly": false,
+    "name": "cfrmfctr",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "MOBILE"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1752941583,
+    "httpOnly": false,
+    "name": "FPLC",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "uwpgzuPjru6ocgrBJ0CaHgmtABZD1DfaiRKsi0eL7%2FMbxsT4aMAFJoDJmDcB8Ulp5v7vtUCWxXHic%2F%2BK3QNgG4ovbybTLEvhwIzKIjQH2%2Bhhm3Hxe13Yj85XaRLYJQ%3D%3D"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1768767182,
+    "httpOnly": false,
+    "name": "frmfctr",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "wide"
+  },
+  {
+    "domain": ".www.airbnb.mx",
+    "expiry": 1768767182,
+    "httpOnly": false,
+    "name": "jitney_client_session_updated_at",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1752869582.018"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": true,
+    "name": "_aat",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "0%7CRt%2BleWKnT8nuj9X6d4%2B8diblKQE5qoaFc0uAxYJHLDxqCM08fM1Ck3LNA7YERr0o"
+  },
+  {
+    "domain": ".www.airbnb.mx",
+    "expiry": 1768767182,
+    "httpOnly": false,
+    "name": "jitney_client_session_created_at",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1752869582.018"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": true,
+    "name": "_aaj",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "24%7C1%7CbL09zE6P4rQ8A30Wr6tnArTqks13DHFi9K0osQ68uecq7JRnWezbedRIvvQ7k%2BExuSpL679LiESKu12ZgjNm8CrqrDHrRiCgU74LOf6xQBt6OyEy%2BwcW8qoNvpD7iSjz%2BPVOW1P3hFeE5A0EPxIvdYG0Ku5ip7emYqBGwKsOi73j4ydxR7s7U40XTrVMhb1sO%2FLhyuno4FEOBY7FTioI%2FqpN7fdAnMK1a0jBhomBtjPpAPu8%2BFUAjP%2BpcvikRgab3bmkOOAdrlo7MPLuSyF5xJ8TTnzU1MiCWlwroNt63ojR4D90e8uZnek2wBAUmrBt1h%2BHgaUJhwGIHoNUf8Z%2FP0xxZb8t8UM3d3AozkmQxlDTzQozdyoG8OvCrT89rqFzPur5i1HTtH%2BKW6PLVdGTBrx7WQHU7s1yta3Zdll5IbOD9dZ8ua5%2FFBWCDa4c9VIsHaioJW14VvMaPqSRAD4EXAXa2fC8Rosmx8qqt4bKa%2FPzsn2ROBoOA7VXFZgk24IldltWjtpxD8wXKJRaNj5yg6oUd3pozr471GfNqxjUJU4iFSQklxCTyMGaAYfqhQwR4ZEPkN7NLfWnhCbZuxpgtxQGoKOnCd7poxzXQ9lXjKBPdpHOSDYS7rg8fPBas0a7cxpv%2B8yGKNgqZHduRy9cHOT%2FtuAD2Hk9Efj2IDrl7BlpjsH%2FKYbmc3F1YIfcY7ABPpGlKBHzgq8vtTgNZM0SPwcz1SkbDPH8lwCkykZmFjrBm%2FTd%2FbCgjkmyeD2IJyM%2FHnJQMJ9WqSus1WKiCV2YYapL0u2lSHREh01du310"
+  },
+  {
+    "domain": ".www.airbnb.mx",
+    "expiry": 1768767182,
+    "httpOnly": false,
+    "name": "jitney_client_session_id",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "e74e6331-a4cf-44fb-9bca-ad6d3fccccdd"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1768767183,
+    "httpOnly": false,
+    "name": "_ccv",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "cban%3A0_183215%3D1%2C0_200000%3D1%2C0_183345%3D1%2C0_183243%3D1%2C0_183216%3D1%2C0_179751%3D1%2C0_200003%3D1%2C0_200005%3D1%2C0_179754%3D1%2C0_179750%3D1%2C0_179737%3D1%2C0_179744%3D1%2C0_179739%3D1%2C0_179743%3D1%2C0_179749%3D1%2C0_200012%3D1%2C0_200011%3D1%2C0_183217%3D1%2C0_183219%3D1%2C0_183096%3D1%2C0_179747%3D1%2C0_179740%3D1%2C0_179752%3D1%2C0_183241%3D1%2C0_200007%3D1%2C0_183346%3D1%2C0_183095%3D1%2C0_210000%3D1%2C0_210001%3D1%2C0_210002%3D1%2C0_210003%3D1%2C0_210004%3D1%2C0_210010%3D1%2C0_210012%3D1%2C0_210008%3D1%2C0_210016%3D1%2C0_210017%3D1"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429588,
+    "httpOnly": false,
+    "name": "_ga",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GA1.1.916458807.1752869584"
+  },
+  {
+    "domain": ".www.airbnb.mx",
+    "expiry": 1768767263,
+    "httpOnly": false,
+    "name": "previousTab",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "%7B%22id%22%3A%2264d22bc1-3786-478f-b3f3-5c22baec96c3%22%7D"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "httpOnly": true,
+    "name": "_pt",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1--WyI1YzU0M2VkYWFkNzQyYzQ2OWJhZjY0MzQ1MWNlODQ4MjBiNjY5OTk2Il0%3D--d7cc16cad7f77de407ff1b93bb8abb04efd4d732"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1752876781,
+    "httpOnly": false,
+    "name": "ak_bmsc",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "2E2115C9B850817B717F474810BAFB3C~000000000000000000000000000000~YAAQTc8vFxe6ewiYAQAAUDwrHxylcsULpJnMCSqjwIvlM3jyzVN2T3juYxW1hzy9sxOLgY149T3R0ZnGIYmno5lQPTGxcNeJrVU8wcSCFu6Mg6HfJ+SYj6f/FLfHL1GPbCJqaQa4w93B34onU76YWln+2TtgMQOPsqHFQvWYbUjRDO7awM2ZTCEM11GGBkAX2ngL8kU/OOmb1+DjpOZlI/Bm3eXPmmf1a54RjoNQqkTlLkPWRWIhWMIvtVYQsgarKqJPO+hYuT977s4FWfB6AIAUjHdSb8pRp5YVHcCklLHp+59Vud19k1/gtorSlBeU91TiZCx7rRnxH6pKn/41agLnMpVbkSTiOaiDRmeSXULv4A8ebXMQi0GeN8x2zJe9YHhdxN2UzRwx"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429588,
+    "httpOnly": true,
+    "name": "FPID",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "FPID2.2.%2FnJkrSxMku3vopcY2Av3rCcHqCPI8Ec3ie3EBVVmJGE%3D.1752869583"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429581,
+    "httpOnly": false,
+    "name": "everest_cookie",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1752869583.EAMTQxOTliN2M1YTc0ND.JwODUCOyv6H_0A3Do21NCUmu3ZuU7JyRVmBRTADq-Lc"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": false,
+    "name": "_user_attributes",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "%7B%22curr%22%3A%22MXN%22%2C%22id_str%22%3A%22697001080%22%2C%22id%22%3A697001080%7D"
+  },
+  {
+    "domain": ".airbnb.mx",
+    "expiry": 1787429681,
+    "httpOnly": false,
+    "name": "bev",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1752869583_EAZmJmYjM3OWVjMj"
+  }
+]
